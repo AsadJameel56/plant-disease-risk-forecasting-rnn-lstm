@@ -1,0 +1,32 @@
+{
+  "source": "Open-Meteo Historical Weather API (archive, ERA5-based)",
+  "api_url": "https://archive-api.open-meteo.com/v1/archive",
+  "request_url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.5497&longitude=74.3436&start_date=2020-01-01&end_date=2026-11-30&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cprecipitation%2Cwind_speed_10m&timezone=Asia%2FKarachi",
+  "query_parameters": {
+    "latitude": 31.5497,
+    "longitude": 74.3436,
+    "start_date": "2020-01-01",
+    "end_date": "2026-11-30",
+    "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,wind_speed_10m",
+    "timezone": "Asia/Karachi"
+  },
+  "retrieval_date": "2026-12-17",
+  "requested_start_date": "2020-01-01",
+  "requested_end_date": "2026-11-30",
+  "returned_start": "2020-01-01T00:00",
+  "returned_end": "2026-11-30T23:00",
+  "returned_rows": 60624,
+  "api_latitude": 31.528997,
+  "api_longitude": 74.38995,
+  "api_timezone": "Asia/Karachi",
+  "hourly_units": {
+    "time": "iso8601",
+    "temperature_2m": "\u00b0C",
+    "relative_humidity_2m": "%",
+    "dew_point_2m": "\u00b0C",
+    "precipitation": "mm",
+    "wind_speed_10m": "km/h"
+  },
+  "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)",
+  "collection_method": "Scripted collection: this script queried the public Open-Meteo archive API for hourly Lahore weather and saved the response as CSV. Daily features and the late-blight-favourable-hours target are derived in prepare_data.py. No disease incidence was observed."
+}
