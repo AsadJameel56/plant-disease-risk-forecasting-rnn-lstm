@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plant Disease Risk Forecasting (Part B) — RNN vs LSTM</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <p class="kicker">Deep Learning Project · Part B</p>
+  <h1>Plant Disease Risk Forecasting: RNN vs LSTM</h1>
+  <p class="subtitle">Part B is the <strong>early-warning</strong> half of one plant-health
+  system. From the previous 14 days of Lahore weather, two models built from scratch in
+  NumPy forecast tomorrow's <strong>late-blight-favourable hours</strong> (10–25 °C with
+  relative humidity ≥ 90%). If risk is Moderate or High, the farmer scouts the field —
+  and <strong>Part A</strong> identifies the disease from a leaf photo.</p>
+  <p class="byline">Asad Jameel · Roll No SU92-BSCSM-F23-722 · Section 7B ·
+  Deep Learning (CAI601310), Superior University Lahore</p>
+  <p class="parta">
+    <a class="btn" href="https://plant-disease-detection-dl.vercel.app" target="_blank" rel="noopener">🌿 Open Part A: leaf-photo disease detection demo</a>
+    <a class="btn ghost" href="https://github.com/AsadJameel56/plant-disease-detection-dl" target="_blank" rel="noopener">Part A GitHub repository</a>
+  </p>
+</header>
+
+<section class="card workflow">
+  <h2>How Part A and Part B connect</h2>
+  <ol>
+    <li><strong>Part B warns:</strong> tomorrow's late-blight risk is forecast from weather.</li>
+    <li><strong>Farmer scouts:</strong> if risk is Moderate/High, inspect potato/tomato leaves.</li>
+    <li><strong>Part A confirms:</strong> photograph a suspect leaf; the MobileNetV2 model
+    (38 PlantVillage classes, 96.28% test accuracy) identifies the disease.</li>
+  </ol>
+  <p class="muted">Part B forecasts disease-favourable conditions (risk), not observed
+  disease cases. Confirmation with Part A / field inspection is still needed.</p>
+</section>
+
+<section class="card">
+  <h2>Held-out test results</h2>
+  <p id="test-period" class="muted"></p>
+  <table id="metrics-table">
+    <thead><tr><th>Model</th><th>MAE (hours)</th><th>RMSE (hours)</th><th>R²</th><th>Risk-category accuracy</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="muted">MAE is the primary metric. Risk categories: Low &lt; 6 favourable hours,
+  Moderate 6–10 h, High &gt; 10 h. Persistence = "tomorrow will be like today".
+  Category accuracy is flattered by many Low days, so the report also gives alert recall.</p>
+</section>
+
+<section class="card">
+  <h2>Try a real test example</h2>
+  <label for="preset-select">Choose a target date from the held-out test year:</label>
+  <select id="preset-select"></select>
+  <div id="prediction-cards" class="cards"></div>
+  <p id="advice" class="advice"></p>
+  <h3>The 14 input days the models see</h3>
+  <div class="table-wrap">
+    <table id="input-table">
+      <thead><tr><th>Date</th><th>Min °C</th><th>Max °C</th><th>RH mean %</th>
+      <th>Hours RH≥90%</th><th>Favourable h</th><th>Rain mm</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p class="muted">Inference runs entirely in JavaScript (app.js) using the exported
+  weights in model_data.js — the same weights saved in models/*.npz in the repository.
+  JavaScript predictions were verified against the Python implementation.</p>
+</section>
+
+<footer>
+  <p>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0),
+  collected with the script in <code>src/collect_data.py</code>.
+  Risk definition follows UF/IFAS late-blight guidance and the Hutton criteria
+  (AHDB / James Hutton Institute, 2017).</p>
+</footer>
+
+<script src="model_data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
