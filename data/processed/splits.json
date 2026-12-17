@@ -1,0 +1,131 @@
+{
+  "window_days": 14,
+  "features": [
+    "tmin_c",
+    "tmax_c",
+    "tmean_c",
+    "rh_mean_pct",
+    "rh_max_pct",
+    "hours_rh90",
+    "favourable_hours",
+    "precip_log1p",
+    "dewpoint_mean_c",
+    "wind_max_kmh",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "scaled_features": [
+    "tmin_c",
+    "tmax_c",
+    "tmean_c",
+    "rh_mean_pct",
+    "rh_max_pct",
+    "hours_rh90",
+    "favourable_hours",
+    "precip_log1p",
+    "dewpoint_mean_c",
+    "wind_max_kmh"
+  ],
+  "feature_mean": [
+    18.23828345567476,
+    29.873630717108977,
+    23.644659326181063,
+    64.1589732731037,
+    83.60756634669679,
+    3.5239977413890458,
+    1.4466403162055337,
+    0.4100231655885926,
+    15.063946922642575,
+    14.098814229249012,
+    0.0,
+    0.0
+  ],
+  "feature_std": [
+    7.834211136688934,
+    7.686876720616101,
+    7.791814816398508,
+    17.72169311543438,
+    15.728323410918225,
+    4.937310566221664,
+    3.076449909960047,
+    0.8178770473850999,
+    6.787160892569402,
+    5.424460333488357,
+    1.0,
+    1.0
+  ],
+  "target": "favourable_hours tomorrow: hours with 10<=temp<=25C and RH>=90%",
+  "target_mean": 1.4425483503981797,
+  "target_std": 3.0594876941628497,
+  "prediction_clip_hours": [
+    0,
+    24
+  ],
+  "risk_categories": {
+    "Low": "<6 favourable hours",
+    "Moderate": "6-10 favourable hours",
+    "High": ">10 favourable hours"
+  },
+  "scaler_fit": "train period only",
+  "split_rule": "chronological by target date, approx 70/15/15, identical for both models",
+  "cleaning_and_aggregation": {
+    "raw_hourly_rows": 60624,
+    "duplicate_timestamps_removed": 0,
+    "missing_hours_inserted": 0,
+    "missing_values_before_fill": {
+      "temperature_c": 0,
+      "relative_humidity_pct": 0,
+      "dew_point_c": 0,
+      "precipitation_mm": 0,
+      "wind_speed_kmh": 0
+    },
+    "missing_values_after_fill": 0,
+    "daily_rows": 2526,
+    "date_min": "2020-01-01",
+    "date_max": "2026-11-30",
+    "days_with_24_hours": 2526,
+    "target_favourable_hours": {
+      "mean": 1.3915281076801267,
+      "std": 2.9965524332399256,
+      "median": 0.0,
+      "max": 24,
+      "zero_days": 1775,
+      "zero_fraction": 0.7026920031670626,
+      "category_counts": {
+        "Low": 2276,
+        "Moderate": 184,
+        "High": 66
+      },
+      "category_fractions": {
+        "Low": 0.9010292953285828,
+        "Moderate": 0.0728424386381631,
+        "High": 0.026128266033254157
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "n_sequences": 1758,
+      "target_date_min": "2020-01-15",
+      "target_date_max": "2024-11-06",
+      "target_mean_hours": 1.4425483503981797,
+      "high_risk_days": 51
+    },
+    "val": {
+      "n_sequences": 377,
+      "target_date_min": "2024-11-07",
+      "target_date_max": "2025-11-18",
+      "target_mean_hours": 1.2785145888594165,
+      "high_risk_days": 6
+    },
+    "test": {
+      "n_sequences": 377,
+      "target_date_min": "2025-11-19",
+      "target_date_max": "2026-11-30",
+      "target_mean_hours": 1.2360742705570291,
+      "high_risk_days": 8
+    }
+  },
+  "train_daily_rows_for_scaler": 1771,
+  "train_daily_date_max": "2024-11-05"
+}
