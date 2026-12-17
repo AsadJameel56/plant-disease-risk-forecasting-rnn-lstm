@@ -166,10 +166,10 @@ locations/years.
 
 ## Project Links
 
-- Part B GitHub: [ADD PART B GITHUB URL — planned: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm]
-- Part B Live Demo (Vercel): [ADD PART B VERCEL DEMO URL]
+- Part B GitHub: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm
+- Part B Live Demo (Vercel): https://plant-disease-risk-forecasting-rnn.vercel.app
 - Presentation Video (YouTube): [ADD YOUTUBE VIDEO URL]
-- Part B Report: [ADD REPORT LINK — planned path: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm/blob/main/report/report.pdf]
+- Part B Report: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm/blob/main/report/report.pdf
 - Part A GitHub: https://github.com/AsadJameel56/plant-disease-detection-dl
 - Part A Live Demo: https://plant-disease-detection-dl.vercel.app
 
