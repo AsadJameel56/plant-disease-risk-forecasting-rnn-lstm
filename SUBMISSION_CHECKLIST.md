@@ -20,9 +20,9 @@ Instructor: Dr. Munir Ahmad *(verify name/spelling and LinkedIn profile before p
 | 12 | Follow Part A project format | README order: 1 Overview, 2 Technologies, 3 Dataset, 4 Models, 5 Test Results, 6 Project Files, 7 Limitations, 8 Project Links | ✅ Done |
 | 13 | Public GitHub repo: source + dataset + weights + README reproduction | Public repo https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm — all 38 files pushed and verified | ✅ Done |
 | 14 | Working Vercel demo showing example predictions | `demo/` runs both models live in JS, links to Part A demo. Live at https://plant-disease-risk-forecasting-rnn.vercel.app | ✅ Done |
-| 15 | Connect Part A repo back to Part B | Add Part B repo + demo links into Part A repo README, and fix Part A README placeholder Project Links with real URLs | ✅ Done |
+| 15 | Connect Part A repo back to Part B | Add Part B repo + demo links into Part A repo README, and fix Part A README placeholder Project Links with real URLs | ⏳ To update |
 | 16 | Short report | `report/report.pdf` + editable `report/report.md` | ✅ Done |
-| 17 | Narrated presentation on YouTube (public/unlisted) | `presentation/slides.pdf` + `presentation/narration_script.md` (~5 min). Record in Asad's own voice + upload | ⏳ To record/upload |
+| 17 | Narrated presentation on YouTube (public/unlisted) | Public on new channel Asad Jameel (@AsadJameel56): https://youtu.be/bjUHi9Z-kkk (AI narration, disclosed in video + description; custom thumbnail pending optional phone verification) | ✅ Done |
 | 18 | LinkedIn post: image + description + project link + instructor tag | `linkedin_post_draft.md` + `results/linkedin_project_image.png`. Fill URLs, tag instructor, post Public | ⏳ To post |
 | 19 | Submit GitHub + Vercel + report + video + LinkedIn links together in LMS | Slots below | ⏳ To submit |
 | 20 | Verify instructor can open each link | Open every link logged-out/incognito before LMS submission | ⏳ To verify |
@@ -32,13 +32,13 @@ Instructor: Dr. Munir Ahmad *(verify name/spelling and LinkedIn profile before p
 - [x] Part B GitHub repository (AsadJameel56, Public): https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm
 - [x] Part B Vercel live demo URL: https://plant-disease-risk-forecasting-rnn.vercel.app
 - [x] Part B report link: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm/blob/main/report/report.pdf
-- [ ] YouTube presentation URL (public/unlisted): ______________________
+- [x] YouTube presentation URL (Public): https://youtu.be/bjUHi9Z-kkk
 - [ ] LinkedIn post URL: ______________________
 - [ ] Instructor tagged on LinkedIn (confirm correct profile): ______________________
 - [x] Part A GitHub repository: https://github.com/AsadJameel56/plant-disease-detection-dl
 - [x] Part A live demo: https://plant-disease-detection-dl.vercel.app
-- [x] Part A README updated with Part B links + its placeholder links fixed
-- [x] README §8 + report Project Links updated with real Part B URLs (YouTube placeholder remains until upload)
+- [ ] Part A README updated with Part B links + its placeholder links fixed
+- [x] README §8 + report Project Links updated with real Part B URLs including YouTube
 - [x] LinkedIn draft URL placeholders replaced (instructor tag still to fill before posting)
 - [ ] All links opened successfully in a private/incognito window (logged-out check)
 - [ ] All links submitted together in LMS: date/time ______________________

@@ -32,6 +32,7 @@ Honest finding: Part B forecasts disease-favourable conditions, not disease itse
 So the workflow is: Part B warns → farmer scouts → Part A confirms from a leaf photo.
 
 🔗 Part B code, dataset and trained weights: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm
+🎬 Presentation video: https://youtu.be/bjUHi9Z-kkk
 ▶️ Part B live demo: https://plant-disease-risk-forecasting-rnn.vercel.app
 🌿 Part A demo: https://plant-disease-detection-dl.vercel.app
 📦 Part A code: https://github.com/AsadJameel56/plant-disease-detection-dl
