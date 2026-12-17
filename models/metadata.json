@@ -1,0 +1,101 @@
+{
+  "task": "Part B: forecast tomorrow's late-blight-favourable hours in Lahore from previous 14 days (early warning connected to Part A plant disease detection)",
+  "seed": 42,
+  "hidden_dim": 32,
+  "batch_size": 32,
+  "learning_rate": 0.003,
+  "optimiser": "Adam (hand-implemented), beta1=0.9, beta2=0.999",
+  "gradient_clipping_global_norm": 1.0,
+  "max_epochs": 200,
+  "early_stopping": "patience 25 on validation MSE, best checkpoint restored",
+  "window_days": 14,
+  "features": [
+    "tmin_c",
+    "tmax_c",
+    "tmean_c",
+    "rh_mean_pct",
+    "rh_max_pct",
+    "hours_rh90",
+    "favourable_hours",
+    "precip_log1p",
+    "dewpoint_mean_c",
+    "wind_max_kmh",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "feature_mean": [
+    18.23828345567476,
+    29.873630717108977,
+    23.644659326181063,
+    64.1589732731037,
+    83.60756634669679,
+    3.5239977413890458,
+    1.4466403162055337,
+    0.4100231655885926,
+    15.063946922642575,
+    14.098814229249012,
+    0.0,
+    0.0
+  ],
+  "feature_std": [
+    7.834211136688934,
+    7.686876720616101,
+    7.791814816398508,
+    17.72169311543438,
+    15.728323410918225,
+    4.937310566221664,
+    3.076449909960047,
+    0.8178770473850999,
+    6.787160892569402,
+    5.424460333488357,
+    1.0,
+    1.0
+  ],
+  "target_mean": 1.4425483503981797,
+  "target_std": 3.0594876941628497,
+  "splits": {
+    "train": {
+      "n_sequences": 1758,
+      "target_date_min": "2020-01-15",
+      "target_date_max": "2024-11-06",
+      "target_mean_hours": 1.4425483503981797,
+      "high_risk_days": 51
+    },
+    "val": {
+      "n_sequences": 377,
+      "target_date_min": "2024-11-07",
+      "target_date_max": "2025-11-18",
+      "target_mean_hours": 1.2785145888594165,
+      "high_risk_days": 6
+    },
+    "test": {
+      "n_sequences": 377,
+      "target_date_min": "2025-11-19",
+      "target_date_max": "2026-11-30",
+      "target_mean_hours": 1.2360742705570291,
+      "high_risk_days": 8
+    }
+  },
+  "models": {
+    "rnn": {
+      "model": "rnn",
+      "parameters": 1473,
+      "epochs_run": 35,
+      "best_epoch": 10,
+      "best_val_mse_standardised": 0.48367933568777643,
+      "best_val_mae_hours": 1.1681358498109478,
+      "final_train_mse_standardised": 0.3782645823032031,
+      "training_seconds": 3.6
+    },
+    "lstm": {
+      "model": "lstm",
+      "parameters": 5793,
+      "epochs_run": 33,
+      "best_epoch": 8,
+      "best_val_mse_standardised": 0.4805050391629444,
+      "best_val_mae_hours": 1.23280863246086,
+      "final_train_mse_standardised": 0.3828925493240556,
+      "training_seconds": 13.8
+    }
+  }
+}
