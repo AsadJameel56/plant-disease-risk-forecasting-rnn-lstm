@@ -168,7 +168,7 @@ locations/years.
 
 - Part B GitHub: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm
 - Part B Live Demo (Vercel): https://plant-disease-risk-forecasting-rnn.vercel.app
-- Presentation Video (YouTube): [ADD YOUTUBE VIDEO URL]
+- Presentation Video (YouTube): https://youtu.be/bjUHi9Z-kkk
 - Part B Report: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm/blob/main/report/report.pdf
 - Part A GitHub: https://github.com/AsadJameel56/plant-disease-detection-dl
 - Part A Live Demo: https://plant-disease-detection-dl.vercel.app
