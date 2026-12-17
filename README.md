@@ -270,10 +270,10 @@ the vanilla RNN's single overwritten hidden state.
 
 ## 8. Project Links
 
-- **Part B GitHub Repository:** [ADD PART B GITHUB URL — planned: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm]
-- **Part B Live Demo (Vercel):** [ADD PART B VERCEL DEMO URL]
+- **Part B GitHub Repository:** https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm
+- **Part B Live Demo (Vercel):** https://plant-disease-risk-forecasting-rnn.vercel.app
 - **Presentation Video (YouTube):** [ADD YOUTUBE VIDEO URL]
-- **Part B Project Report:** [ADD REPORT LINK — planned path: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm/blob/main/report/report.pdf]
+- **Part B Project Report:** https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm/blob/main/report/report.pdf
 - **Part A GitHub Repository:** https://github.com/AsadJameel56/plant-disease-detection-dl
 - **Part A Live Demo (Vercel):** https://plant-disease-detection-dl.vercel.app
 

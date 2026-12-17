@@ -1,8 +1,7 @@
 # LinkedIn Post Draft
 
 **Attach image:** `results/linkedin_project_image.png` (1200×627)
-**Before posting:** replace `[PART B GITHUB URL]`, `[PART B VERCEL DEMO URL]` and
-`[INSTRUCTOR TAG]` with the real links and the instructor's tagged LinkedIn profile.
+**Before posting:** replace `[INSTRUCTOR TAG]` with the instructor's tagged LinkedIn profile.
 Confirm the instructor's correct profile first. Keep the post visibility Public.
 
 ---
@@ -32,8 +31,8 @@ train/validation/test splits.
 Honest finding: Part B forecasts disease-favourable conditions, not disease itself.
 So the workflow is: Part B warns → farmer scouts → Part A confirms from a leaf photo.
 
-🔗 Part B code, dataset and trained weights: [PART B GITHUB URL]
-▶️ Part B live demo: [PART B VERCEL DEMO URL]
+🔗 Part B code, dataset and trained weights: https://github.com/AsadJameel56/plant-disease-risk-forecasting-rnn-lstm
+▶️ Part B live demo: https://plant-disease-risk-forecasting-rnn.vercel.app
 🌿 Part A demo: https://plant-disease-detection-dl.vercel.app
 📦 Part A code: https://github.com/AsadJameel56/plant-disease-detection-dl
 
