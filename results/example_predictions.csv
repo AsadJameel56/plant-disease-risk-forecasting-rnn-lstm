@@ -1,0 +1,13 @@
+target_date,previous_day_favourable_hours,actual_favourable_hours,actual_risk_category,rnn_pred_hours,rnn_risk_category,lstm_pred_hours,lstm_risk_category,persistence_pred_hours,rnn_abs_error_hours,lstm_abs_error_hours
+2025-11-19,2.0,2.0,Low,1.79,Low,2.23,Low,2.0,0.21,0.23
+2025-12-13,5.0,13.0,High,3.85,Low,3.19,Low,5.0,9.15,9.81
+2025-12-20,12.0,15.0,High,8.29,Moderate,7.74,Moderate,12.0,6.71,7.26
+2025-12-21,15.0,15.0,High,9.71,Moderate,10.06,High,15.0,5.29,4.94
+2026-01-01,10.0,16.0,High,7.88,Moderate,7.91,Moderate,10.0,8.12,8.09
+2026-01-12,0.0,0.0,Low,0.05,Low,0.01,Low,0.0,0.05,0.01
+2026-03-06,0.0,0.0,Low,0.01,Low,0.28,Low,0.0,0.01,0.28
+2026-04-29,0.0,0.0,Low,0.54,Low,0.15,Low,0.0,0.54,0.15
+2026-06-22,0.0,0.0,Low,0.94,Low,0.0,Low,0.0,0.94,0.0
+2026-08-15,0.0,0.0,Low,1.74,Low,1.71,Low,0.0,1.74,1.71
+2026-10-07,0.0,4.0,Low,0.71,Low,1.43,Low,0.0,3.29,2.57
+2026-11-30,0.0,3.0,Low,0.61,Low,2.27,Low,0.0,2.39,0.73
